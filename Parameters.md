@@ -39,7 +39,7 @@ API 监听非本地地址时必须显式加 `--api-allow-remote`，否则脚本�
 | `--vless-service-name <名称>` | grpc 服务名 | `vless` |
 | `--vless-cert <路径>` | TLS 证书文件 | — |
 | `--vless-key <路径>` | TLS 私钥文件 | — |
-| `--vless-reality-dest <目标>` | Reality 回落目标 | `www.cloudflare.com:443` |
+| `--vless-reality-dest <目标>` | Reality 回落目标 | `www.apple.com:443` |
 | `--vless-reality-sni <列表>` | Reality SNI，逗号分隔 | 取 dest 主机名 |
 | `--vless-reality-short-id <id>` | Reality shortId | 自动生成 |
 | `--vless-reality-private-key <私钥>` | 复用已有 Reality 私钥 | 自动生成 |

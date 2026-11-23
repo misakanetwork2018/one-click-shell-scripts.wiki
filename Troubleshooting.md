@@ -51,7 +51,7 @@ journalctl -u xray -n 50 --no-pager
 
 - 客户端必须支持 REALITY，且 `pbk`（公钥）与 `sid`（shortId）与 `account.txt` 一致。
 - `sni` 必须与服务端 `serverNames` 列表中的某一项完全一致。
-- 回落目标必须支持 TLS 1.3 且从服务器可达；`curl -v https://www.cloudflare.com` 能在服务器上跑通再换别的目标。
+- 回落目标必须支持 TLS 1.3 且从服务器可达；`curl -v https://www.apple.com` 能在服务器上跑通再换别的目标。若用了只支持 TLS 1.2 的站点（如 cisco.com），客户端会报 `REALITY: received real certificate (potential MITM or redirection)`，改用 apple.com 等 TLS 1.3 站点即可。
 - 传输只支持 tcp/grpc，客户端选 ws 一定连不上。
 
 ## VMess / Shadowsocks 连不上

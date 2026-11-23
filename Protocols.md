@@ -10,7 +10,7 @@ VLESS 默认开启，端口 443，安全层默认 Reality。三个安全模式�
 
 `--vless-security reality`。脚本自动生成 x25519 密钥对与 shortId，写入配置并输出客户端链接。
 
-- 回落目标：`--vless-reality-dest`，默认 `www.cloudflare.com:443`。选一个支持 TLS 1.3 的境外站点，不要用会被墙的域名（Xray 会警告 microsoft 系目标增加 IP 被封锁概率）。
+- 回落目标：`--vless-reality-dest`，默认 `www.apple.com:443`。选一个支持 TLS 1.3 的境外站点，不要用会被墙的域名（Xray 会警告 microsoft 系目标增加 IP 被封锁概率）。TLS 1.2 站点（如 cisco.com）会导致客户端报 `REALITY: received real certificate`，务必避开。
 - SNI：默认取回落目标的主机名；可 `--vless-reality-sni a.com,b.com` 指定多个，用逗号分隔。
 - 私钥：自动生成；已有私钥时用 `--vless-reality-private-key` 复用，脚本会用 `xray x25519 -i` 推导对应公钥。
 - 仅支持 tcp / grpc 传输，Reality 不支持 ws（脚本会直接拒绝这种组合）。
